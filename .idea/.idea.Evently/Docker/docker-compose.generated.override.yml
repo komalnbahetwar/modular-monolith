@@ -1,0 +1,21 @@
+# This is a generated file. Not intended for manual editing.
+version: "3.9"
+services:
+  evently.api:
+    build:
+      context: "/Users/komalbahetwar/learning/modular-monolith/evently_9"
+      dockerfile: "src/API/Evently.Api/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net8.0/Evently.Api.dll"
+    environment:
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "eventlyapi:dev"
+    ports: []
+    volumes:
+    - "/Users/komalbahetwar/learning/modular-monolith/evently_9/src/API/Evently.Api:/app:rw"
+    - "/Users/komalbahetwar/learning/modular-monolith/evently_9:/src:rw"
+    - "/Users/komalbahetwar/.nuget/packages:/home/app/.nuget/packages"
+    working_dir: "/app"
